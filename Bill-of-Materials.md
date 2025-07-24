@@ -6,6 +6,8 @@
   - [Amazon Link](https://www.amazon.com/PJRC-Teensy-4-1-Without-Pins/dp/B088D3FWR7)
 - **Teensy 4.0**  
   - [Amazon Link](https://www.amazon.com/Microcontroller-Development-Standard-Non-Lockable-Version/dp/B0CV19K9PY)
+- **Teensy 4.0 breakout board - This is not necessary, but I had one on hand and used it rather than a prototype board**
+  - [Amazon Link](https://www.amazon.com/Breakout-Terminal-Expansion-Compatible-Arduino/dp/B0C5SXFTC1)
 - **Encoder Knobs**  
   - [Amazon Link](https://www.amazon.com/dp/B0DZTX96NH)
 - **Addressable LEDs 2.7mm (cut to 20 12-pixel strips)**  
@@ -24,7 +26,7 @@
 - **Wire - I suggest getting silicone insulated wire**  
 - **JST-XH Connector Kit - Used for prototype board connections**  
   - [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K)
-- **JST-XH Connectors (larger sizes are hard to find, if you can find just the connectors get them, used these and removed wires)**  
+- **JST-XH Connectors - Removed some of the wires for connectors and used some of them to keep from crimping everything myself**  
   - [Amazon Link](https://www.amazon.com/dp/B0DS2GHWRS)
 
 
