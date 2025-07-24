@@ -60,7 +60,7 @@
   - [Amazon Link](https://www.amazon.com/dp/B01D8FLXJU)
    - 1x Female DC barrel connector (don't use cheap plastic ones)  
      - [Amazon Link](https://www.amazon.com/Threaded-Adapter-Connector-Dustproof-lkelyonewy/dp/B091PS6XQ4)
-    - 1 Fuse holder and 2 amp fuse (2 amps seems to be holding up fine with the default brightness and motor pwm settings)
+    - 1 Fuse holder and ~2 amp fuse
 
 ### Incomplete list
 #### Updates coming soon...
