@@ -23,7 +23,7 @@
 
 
 ### Wiring and connectors
-- **Wire - I suggest getting silicone insulated wire**  
+- **Wire - I suggest getting silicone insulated wire 26-30awg is fine**  
 - **JST-XH Connector Kit - Used for prototype board connections**  
   - [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K)
 - **JST-XH Connectors - Removed some of the wires for connectors and used some of them to keep from crimping everything myself**  
