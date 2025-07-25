@@ -34,8 +34,10 @@
 
 - **Gateron G Pro 3.0 Brown Switches**  
   - [Amazon Link](https://www.amazon.com/dp/B0CF8DWDGF)
-- **Keycap of your liking, I used XDA**  
+- **Standard Keycaps of your liking, I used XDA**  
   - [Amazon Link](https://www.amazon.com/dp/B0BWMNZ2QH)
+- **Clear/Smokey Keycaps**  
+  - [Amazon Link](https://www.amazon.com/dp/B0CQ2YM5FM)
 - **Diodes**   
   - [Amazon Link](https://www.amazon.com/dp/B0CKRMK45V)
 - **Solid copper wire for matrix no insulation**  
