@@ -10,7 +10,7 @@
   - [Amazon Link](https://www.amazon.com/Breakout-Terminal-Expansion-Compatible-Arduino/dp/B0C5SXFTC1)
 - **Encoder Knobs**  
   - [Amazon Link](https://www.amazon.com/dp/B0DZTX96NH)
-- **Addressable LEDs 2.7mm (cut to 20 12-pixel strips)**  
+- **Addressable LEDs 2.7mm used for Xkeys and Logo**  
   - [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD)
 - **Prototype Boards**  
   - [ElectroCookie](https://www.amazon.com/dp/B07ZYNWJ1S)
