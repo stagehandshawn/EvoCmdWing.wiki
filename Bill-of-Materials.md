@@ -20,6 +20,9 @@
   - [Amazon Link](https://www.amazon.com/naughtystarts-Breakout-Female-Connector-Adapter/dp/B0B1J2ZH9R)
 - **USB Hub, you don't have to use one, it is convenient but there is a chance it will make connections unreliable, so far this one has been working well though**
   - [Amazon Link](https://www.amazon.com/dp/B0BBVDT3QL)
+- **Standard 5mm LED - for the encoder flip button AND Resistor**  
+  - [Amazon Link](https://www.amazon.com/California-JOS-50-PCS-Colorful/dp/B0CR886L92)
+  - ~1kohm resistor, (even with the 1kohm resistor the led is brighter at 3.3v than I would like)
 
 
 ### Wiring and connectors
