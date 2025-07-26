@@ -1,4 +1,4 @@
-## Welcome to the EvoCmdWing wiki!
+# Welcome to the EvoCmdWing wiki!
 <table width="100%">
   <tr>
     <td width="70%">
