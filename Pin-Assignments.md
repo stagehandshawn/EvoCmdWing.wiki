@@ -116,13 +116,22 @@ The EvoCmdWing uses a Teensy 4.1 mcu to manage 13 encoders with buttons, Inner/o
 ## Special Modes
 
 ### Brightness Adjustment Mode
-**Activation:** Hold button 14 (pin 41)
+**Activation:** Hold Encoder Flip button
 
-| Encoder | Function | Range |
+| Turn Encoder | Function | Range |
 |---------|----------|-------|
-| 12      | Off-state brightness | 0-255 |
-| 13      | On-state brightness | 0-255 |
+| 12 (second to last)      | XKey Off-state brightness | 0-255 |
+| 13 (Last)     | XKey On-state brightness | 0-255 |
 
+### Encoder Sensitivity Mode
+**Activation:** Hold Encoder Flip button  
+
+**The XKeys will light up to show sensitivity level 1-8**. 
+
+| Turn Encoder | Function | Range |
+|---------|----------|-------|
+| 5 (Last attribute encoder)      | Attribute Encoder Sensitivity | 1-8 |
+| 6 (First XKey encoder)     | XKey Encoder Sensitivity | 1-8 |
 
 # Teensy 4.0 Keyboard Pin Assignments - Using QMK Firmware
 
