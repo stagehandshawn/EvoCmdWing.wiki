@@ -4,9 +4,75 @@
 ![matrix_wiring](https://github.com/stagehandshawn/EvoCmdWing/blob/main/help_files/EvoCmgWing_keyplate_wiring_diagram.png)
 
 
-## Top plate wiring
+# Top plate wiring
 
-### Encoders
-
+## Encoders
 - [[Pin Assignments]]
-- Coming soon
+### Prepare
+ - Prepare the encoder mount by installing the heat set inserts into the mounts, it is designed so that the M3 screws will screw into the insert opposite the side they are pressed in, this will eliminate the chance that they pull out when we torque down the mount.
+
+- Each encoder will have mounting pins on the bottom, grab a pair of flush or side cutters and bend the pins outwards a little and cut them so that the bottom of the encoder will sit flush against the encoder mount.
+
+- Install all 5 and 8 encoders into their mounting locations.
+  - There are 3 pins on one side of the encoder and 2 on the other, the side with 2 pins should be facing down toward the faders. The 3 pins should be facing the top.
+
+- Insert a M3x20 screw into each location on the top plate and screw the mount down, ensure that all encoders are in the correct orientation.
+
+
+
+### Wiring Encoder Pins
+***
+**Looking from the back with the 3 pins facing up the pins are** **`Pin 2 | GND | Pin 1`**
+
+![encoder_close](https://github.com/stagehandshawn/EvoCmdWing/blob/main/images/encoders_lower_2.png)
+
+### Ground Bus bar
+
+
+1. Cut 2 sections of bare copper wire the length of each encoder mount.
+2. Bend each center pin on the top and one of the pins on the bottom of the encoder up a little.
+3. Use helping hands to hold the Top Plate up.
+4. Add flux to each pin and then tin each pin with solder.
+5. Measure out where the first GND pin will meet the copper wire and add some flux and tin the copper wire.
+6. With a glove on or using another helping hand align the bare copper wire with the encoders, solder the first GND to the copper wire, the copper wire will get very hot very quickly so be careful.
+7. Cut some heat shrink the length from GND pin to the next GND pin and slide it on.
+8. Repeat this process while keeping the bare wire as straight as possible.
+9. Once finished with the bus bar cut excess bare wire if needed.
+
+### Encoder pins
+- Starting from the top right of the Top Plate (encoder 1) we will wire each 2 pins of the encoder data lines. all encoder wiring should exit the left of the Top Plate so when turned over they are just above the location of the Teensy.
+- Remember the far right pin is Pin 1 of each encoder
+
+- The extra length of wire should be about as long as the height of the top plate for installation.
+
+![encoder_wire_length](https://github.com/stagehandshawn/EvoCmdWing/blob/main/images/encoders_all_top.png)
+
+- Solder the wire onto the pin and add heat shrink if you want.
+
+- For the encoder buttons (the 2 pins on the bottom of the encoder, repeat this process for each encoder pin that is not wired to the GND bar.
+
+> Tip: Use as many different colors as you can and keep track of the current XH connector you are wiring for, once you have the number of wires to complete a connector, clean the wires up and cut them all at once nice and flush then crimp and add connector, use a sharpie to label the connector.
+
+- Make sure after soldering and routing the wires that all pins and bus bars are as flat against the encoder as possible, this will make closing the top plate easier.
+
+## Teensy Breakout instructions coming soon for now I have a reference picture of how I routed the wiring.
+- I used jst-XH connectors to route the wires to the Teensy but you will notice I also used this prototype board for connecting my LED strip to my 12v power input.
+- There are many mounting location if you want to separate the LED power from the Teensy prototype board.
+
+![teensy41](https://github.com/stagehandshawn/EvoCmdWing/blob/main/images/teensy4.1_board_1.jpg)
+
+## Power 
+- I am using a 12v input using a female barrel connector.
+- I have a 12v to 5v dc-to-dc converter as the LEDs are 12v powered.
+- You can route power (5v) from the converter to the USB hub to power both Teensys.
+ - WARNING - cut the power connector from the USB-B breakout board so you do not back feed your computer with 5v power.
+- See photos below the converter is in the center
+
+**Cut Power lead to the USB-B breakout**
+
+<img src="https://raw.githubusercontent.com/stagehandshawn/EvoCmdWing/main/images/dc_dc_coverter.png" alt="DC-DC Converter" width="45%">
+<img src="https://raw.githubusercontent.com/stagehandshawn/EvoCmdWing/main/images/usb_b_nopower.png" alt="USB-B No Power" width="45%">
+
+
+# More to come...
+- For now checkout the included pictures in `/images/`
