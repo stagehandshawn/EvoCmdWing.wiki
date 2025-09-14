@@ -1,6 +1,7 @@
 # Wiring Diagrams
 
 ## Key plate wiring
+- The keyboard matrix is wired to a Teensy 4.0, below you will find the wiring for the key switches, the pin assignments page will show you a table of the pins to use on the Teensy 4.0. I used a breakout board for the Teensy 4.0 as I had it laying around already. 
 ![matrix_wiring](https://github.com/stagehandshawn/EvoCmdWing/blob/main/help_files/EvoCmgWing_keyplate_wiring_diagram.png)
 
 
