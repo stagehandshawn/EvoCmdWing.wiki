@@ -65,14 +65,19 @@
 - I am using a 12v input using a female barrel connector.
 - I have a 12v to 5v dc-to-dc converter as the LEDs are 12v powered.
 - You can route power (5v) from the converter to the USB hub to power both Teensys.
- - WARNING - cut the power connector from the USB-B breakout board so you do not back feed your computer with 5v power.
-- See photos below the converter is in the center
+ - WARNING - cut the power connector from the USB-B breakout board so you do not back feed your computer with 5v power. Or use diodes to block any back feeding.
+- See photos below, the converter is in the center
+- I did initially have success in running the whole project off of USB power and connecting an step up converter to 12v to power the LEDs, I went with the 12v power to make sure that I didn't pull too much power from USB 2.0 ports, the power usage is borderline for USB 2.0 spec.
+- You may opt for separating the USB power for the Teensys and running a separate 12v for the LEDS, so that you are not required to also have a 12v power supply to use the control surface, only when you want to use the LEDs, you will still ned a common ground for the LEDS.
 
 **Cut Power lead to the USB-B breakout**
 
 <img src="https://raw.githubusercontent.com/stagehandshawn/EvoCmdWing/main/images/dc_dc_coverter.png" alt="DC-DC Converter" width="45%">
 <img src="https://raw.githubusercontent.com/stagehandshawn/EvoCmdWing/main/images/usb_b_nopower.png" alt="USB-B No Power" width="45%">
 
+## USB
+- You can use a usb hub breakout board to connect both Teensys together and use just one USB output.
+- If you prefer you can use one of the extra D-Type cutouts to run a second USB and have separate outputs.
 
 # More to come...
 - For now checkout the included pictures in `/images/`
