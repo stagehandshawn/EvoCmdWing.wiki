@@ -1,7 +1,7 @@
 # Teensy 4.1 Encoders and Buttons Pin Assignments - EvoCmdWing
 
 ## Overview
-The EvoCmdWing uses a Teensy 4.1 mcu to manage 13 encoders with buttons, Inner/outter toggle, NeoPixel LEDs, and MIDI communication for the grandMA3.
+The EvoCmdWing uses a Teensy 4.1 mcu to manage 13 encoders with buttons, Inner/outter toggle, NeoPixel LEDs, and MIDI communication for the grandma3. A Teensy 4.0 is used for the custom keyboard. 
 
 ## Encoder Pin Assignments
 
@@ -36,7 +36,7 @@ The EvoCmdWing uses a Teensy 4.1 mcu to manage 13 encoders with buttons, Inner/o
 | 41  | Inner/Outer Toggle | 14 | Switches encoder functions between inner/outer ring |
 | 13  | Button LED || Status LED for Inner/Outer encoder mode |
 
-## Keyboard Matrix Pin Assignments
+## Keyboard Matrix Pin Assignments - Teensy 4.0
 
 ### Column Pins
 
