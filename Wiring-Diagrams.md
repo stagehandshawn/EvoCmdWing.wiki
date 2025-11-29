@@ -28,7 +28,7 @@
 ![encoder_close](https://github.com/stagehandshawn/EvoCmdWing/blob/main/images/encoders_lower_2.png)
 
 ### Ground Bus bar
-
+ - There are 2 ground bus bars, one connects the center pins on top (encoder) and the other connects one of the 2 switch pins (pick one)
 
 1. Cut 2 sections of bare copper wire the length of each encoder mount.
 2. Bend each center pin on the top and one of the pins on the bottom of the encoder up a little.
