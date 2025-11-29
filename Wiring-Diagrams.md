@@ -3,7 +3,7 @@
 ## Key plate wiring
 - The keyboard matrix is wired to a Teensy 4.0, below you will find the wiring for the key switches, the pin assignments page will show you a table of the pins to use on the Teensy 4.0. I used a breakout board for the Teensy 4.0 as I had it laying around already. 
 ![matrix_wiring](https://github.com/stagehandshawn/EvoCmdWing/blob/main/help_files/EvoCmgWing_keyplate_wiring_diagram.png)
-
+![matrix_wiring](https://github.com/stagehandshawn/EvoCmdWing/blob/main/images/matrix_led_uncovered.png)
 
 # Top plate wiring
 
@@ -79,6 +79,32 @@
 ## USB
 - You can use a usb hub breakout board to connect both Teensys together and use just one USB output.
 - If you prefer you can use one of the extra D-Type cutouts to run a second USB and have separate outputs.
+
+## Leds
+- The leds are 12v so you will need to run 12v and ground plus Pin 10 from the Teensy 4.1 to them.
+
+### Logo Leds (0-5)
+ - The first 6 leds are to illuminate the logo section, you can cut 6 leds out and solder a 3 wire lead to each side. The data only runs one direction so make sure you run the 12v, gnd, and data (Pin 10) to the correct side.
+ - Leave more wire on the output side to be run to the Xkey leds.
+ - you should use connectors for the wire runs so you can work with them apart and connect them later.
+ - You can then affix this to the Logo Holder and have the wire leads sticking out of the opening, then screw the logo holder into place
+ - These leds will shine through the Logo inserts you printed out and placed inside of the logo cutout of the top plate.
+
+### XKey leds
+ - These leds will be connected to the output of the logo leds.
+ - The Xkey leds are first ran from Xkey 1 to Xkey 8 (from right to left looking at the back of the keys) in one strip. There are 2 leds for each of the shine through windows on the key switches.
+ - The led strip will run under the bare copper runs we ran for our columns, this will hold them in place.
+ - The first led in this run is not used, we skip it to allow us to have room to place the leds directly in the key switch window so the first switch will start at the second led of this strip.
+ - Once you have skipped the first led the next 2 should line up with the first Xkey, and then run them to the end of Xkey 8, the firmware skips the appropriate leds (including the gap of 2 after Xkey4) so that only the leds lined up will illuminate. 
+ - Once the strip is lined up properly you can cut at the end of the strip BUT YOU MUST leave one additional led at the end (this allows us to keep the strip in place and this led will be skipped in software)
+ - You can now solder on the wire to reach to the beginning of Xkey 9. Once again you will skip one led and place the second and third leds into the shine through windows of XKey 9, then you can run the rest of the strip to the end of the XKeys leaving an led at the end so you can better attach the strip.
+ - You can test that the leds line up by powering on the EvoCmdWing, you will see a rainbow effect at boot, or you can connect to the GMA3 run the plugin and populate all Xkeys with different color sequences and check that they line up.
+ - If everything looks good you can use some gaff tape to hold it all together.
+
+![led1](https://github.com/stagehandshawn/EvoCmdWing/blob/main/images/matrix_led_close.png)
+
+
+
 
 # More to come...
 - For now checkout the included pictures in `/images/`
