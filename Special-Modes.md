@@ -1,15 +1,16 @@
 ## Special Modes
 
 ### Brightness Adjustment Mode
-**Activation:** Hold Encoder Flip button
+**Activation:** Hold the Encoder Flip button >500ms and:
 
 | Turn Encoder | Function | Range |
 |---------|----------|-------|
-| 12 (second to last)      | XKey Off-state brightness | 0-255 |
-| 13 (Last)     | XKey On-state brightness | 0-255 |
+| 11 (Xkey 6)      | Logo Brightness | 0-255 |
+| 12 (Xkey 7)      | XKey Off-state brightness | 0-255 |
+| 13 (XKey 8)     | XKey On-state brightness | 0-255 |
 
 ### Encoder Sensitivity Mode
-**Activation:** Hold Encoder Flip button  
+**Activation:** Hold the Encoder Flip button >500ms and:
 
 **The XKeys will light up to show sensitivity level 1-8**. 
 
