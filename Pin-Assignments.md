@@ -34,7 +34,7 @@ The EvoCmdWing uses a Teensy 4.1 mcu to manage 13 encoders with buttons, Inner/o
 | Pin | Function | MIDI Note | Description |
 |-----|----------|-----------|-------------|
 | 41  | Inner/Outer Toggle | 14 | This switch uses an internal pull-up, so connect one side of the switch to GND and the other side to pin 41. |
-| 13  | Button LED || Status LED for Inner/Outer encoder mode. The negative leg (cathode) will attach to a convenient ground location and the positive leg (anode) to pin 41 through a resistor (1kohm or so) depending on brightness level you want, without a resistor the led may burn out. |
+| 13  | Button LED || Status LED for Inner/Outer encoder mode. The negative leg (cathode) will attach to a convenient ground location and the positive leg (anode) to pin 13 through a resistor (1kohm or so) depending on brightness level you want, without a resistor the led may burn out. |
 | 10  | NeoPixel || XKey Appearance and Executor Status|
 
 ## Keyboard Matrix Pin Assignments - Teensy 4.0
